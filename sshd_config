@@ -1,0 +1,9 @@
+# Copy these lines into your sshd config directory.
+# `apple` refers to the UNIX username that will use this instead of a normal shell.
+Match User apple
+        AllowTcpForwarding no
+        X11Forwarding no
+        AllowAgentForwarding no
+        PermitTunnel no
+        GatewayPorts no
+        ForceCommand /home/apple/bad-apple/run.sh
